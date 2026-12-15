@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=6,11,20&text=DHEERAJ%20MISHRA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20SQL%20%7C%20PYTHON%20%7C%20POWER%20BI%20%7C%20DATA-DRIVEN%20INSIGHTS&descAlignY=58&descSize=17" width="100%"/>
 </p>
@@ -79,7 +80,7 @@ Previously, I worked as a **Data Science Intern at Pinnacle Labs**, where I work
 ```text
                     DATA ANALYTICS
                  MAIN CAREER DIRECTION
-                          │
+                         │
         ┌─────────────────┼─────────────────┐
         ▼                 ▼                 ▼
        SQL              PYTHON          VISUALIZATION
@@ -91,23 +92,23 @@ Previously, I worked as a **Data Science Intern at Pinnacle Labs**, where I work
    Views                Analysis
         │                 │                 │
         └─────────────────┼─────────────────┘
-                          ▼
+                         ▼
                   BUSINESS INSIGHTS
-                          │
-                          ▼
+                         │
+                         ▼
                  DATA-DRIVEN DECISIONS
 
 
               SUPPORTING KNOWLEDGE
-                       │
-        ┌──────────────┼──────────────┐
-        ▼              ▼              ▼
+                      │
+        ┌─────────────┼──────────────┐
+        ▼             ▼              ▼
    DATA SCIENCE   MACHINE LEARNING    AI
-        │              │              │
-        ▼              ▼              ▼
+        │             │              │
+        ▼             ▼              ▼
        NLP       Classification   Computer Vision
-                       │
-                       ▼
+                      │
+                      ▼
                 CONTINUOUS LEARNING
 ```
 
@@ -469,6 +470,144 @@ Real-Time Analysis
 
 ---
 
+<details>
+<summary><strong>06 — ThinkFlow AI | AI-Powered Study Planning Workspace</strong></summary>
+
+### Overview
+
+**ThinkFlow AI** is an AI-powered study planner designed to help students manage study schedules, organize academic tasks, track learning progress, and stay focused from one place.
+
+The goal behind ThinkFlow AI is to help students move from scattered study plans to a more structured and effective learning routine.
+
+It brings study planning, task management, productivity, progress tracking, and intelligent assistance together in one workspace.
+
+### Key Features
+
+#### 1. Smart Study Planning
+
+- Organize study tasks.
+- Create structured study schedules.
+- Manage learning routines.
+- Keep academic activities organized in one place.
+
+#### 2. Task Management
+
+- Manage academic tasks and assignments.
+- Track deadlines.
+- Organize daily priorities.
+- Maintain a structured workflow for academic responsibilities.
+
+#### 3. Focus & Productivity
+
+- Build a focused study routine.
+- Stay consistent with academic goals.
+- Organize daily study activities.
+- Improve productivity through structured planning.
+
+#### 4. Progress Tracking
+
+- Monitor learning progress.
+- Track academic activities.
+- Identify areas that need attention.
+- Maintain visibility into learning progress.
+
+#### 5. AI-Powered Experience
+
+- Bring intelligent assistance into the study-planning workflow.
+- Provide AI-powered study assistance.
+- Support students in organizing their learning activities.
+
+### Project Philosophy
+
+```text
+       PLAN
+         ↓
+       FOCUS
+         ↓
+      IMPROVE
+```
+
+ThinkFlow AI follows a simple philosophy:
+
+- **PLAN:** Organize study schedules, tasks, and academic priorities.
+- **FOCUS:** Build consistent study habits and stay productive.
+- **IMPROVE:** Track learning progress and identify areas that need attention.
+
+### Development Experience
+
+Building ThinkFlow AI has been a valuable hands-on experience in:
+
+- Product development
+- Frontend and backend integration
+- Authentication
+- Database management
+- AI-powered application development
+- Building solutions around real student needs
+- Developing and improving a practical student productivity product
+
+### Project Links
+
+- **Live Website:** [ThinkFlow AI](https://thinkflow-study-planner.vercel.app/)
+- **GitHub Repository:** [ThinkFlow AI Repository](https://github.com/dheerajmishra75/thinkflow-study-planner)
+
+</details>
+
+---
+
+<details>
+<summary><strong>07 — OpenOrbit | AI-Powered Open Source Contribution Assistant</strong></summary>
+
+### Overview
+
+**OpenOrbit** is an AI-powered Open Source Contribution Assistant designed to make contributing to open-source projects easier, smarter, and more accessible.
+
+The idea behind OpenOrbit is to help developers discover meaningful GitHub issues, understand unfamiliar repositories, and move towards making quality contributions with AI-powered guidance.
+
+Our team received **Best Open-Source AI Project recognition** at Hacktoberfest Hack Day, Lucknow × Integral University, Lucknow, under Major League Hacking's (MLH) Build Open-Source AI track.
+
+### My Contributions
+
+I primarily worked on the **AI and Python engineering layer**, focusing on:
+
+- Designing and developing the Python-based AI service using FastAPI.
+- Working with open-weight AI models, particularly Google's Gemma.
+- Integrating and experimenting with Ollama for local model inference.
+- Building AI-powered contribution planning and repository-context workflows.
+- Working on MCP (Model Context Protocol) integration to connect AI workflows with real GitHub repository tools.
+- Exploring context processing and AI orchestration to make generated contribution plans more relevant and grounded in actual repository information.
+
+### Technical Focus
+
+| Area | Technologies / Concepts |
+|---|---|
+| Backend AI Service | Python, FastAPI |
+| AI Models | Google Gemma |
+| Local Model Inference | Ollama |
+| AI Integration | LLM Integration |
+| Tool Integration | Model Context Protocol (MCP) |
+| Developer Platform | GitHub |
+| Application | Open Source Contribution Assistant |
+| AI Engineering | Context Processing, AI Orchestration |
+
+### Recognition
+
+- **Best Open-Source AI Project Recognition**
+- Hacktoberfest Hack Day, Lucknow × Integral University, Lucknow.
+- Major League Hacking (MLH) Build Open-Source AI Track.
+- Received a **$25 USD digital gift card** as part of the winning recognition.
+
+This experience helped me understand how AI models, repository context, external tools, and backend services can work together to solve real developer problems.
+
+It was a team effort, and the recognition belongs to everyone who contributed to making OpenOrbit happen.
+
+### Project Link
+
+- [Explore OpenOrbit](https://lnkd.in/guwUaEnf)
+
+</details>
+
+---
+
 # Experience
 
 ## Data Analysis Intern — Elytespark
@@ -550,6 +689,10 @@ Responsibilities include:
 | Stan Fest 2024 | Volunteer |
 | Joker Esports | Founder and Manager of BGMI esports community |
 | Sipher Web Academy | Best Project Rank-1 Award — Python With Data Science |
+| Hacktoberfest Hack Day, Lucknow | Team recognition for Best Open-Source AI Project under MLH's Build Open-Source AI track through OpenOrbit |
+| Major League Hacking (MLH) | Received a $25 USD digital gift card as part of the OpenOrbit project recognition |
+| Google Cloud × GeeksforGeeks | Successfully completed the learning program and earned 3 Google Cloud badges |
+| AWS Builder Center | Received AWS Builder Center goodies in recognition of engagement with the technology and learning community |
 
 </div>
 
@@ -606,6 +749,18 @@ Responsibilities include:
 
 - **AI Tools & ChatGPT Workshop**
 - Issued: February 2026
+
+### Google Cloud × GeeksforGeeks
+
+- **Google Cloud × GeeksforGeeks Learning Program**
+- Successfully completed the program.
+- Earned **3 Google Cloud skill badges**.
+
+**Badges earned:**
+
+- Create Your First Gemini Enterprise Application
+- Configure Service Accounts and IAM Roles for Google Cloud
+- The Basics of Google Cloud Compute
 
 ---
 
@@ -706,6 +861,9 @@ CURRENTLY LEARNING
   - Data Science
   - NLP
   - Artificial Intelligence
+  - AI Engineering
+  - Open-Source AI Development
+  - Google Cloud Technologies
 
 BUILDING
   - Data Analysis Projects
@@ -713,6 +871,8 @@ BUILDING
   - Business Analytics Projects
   - Machine Learning Projects
   - NLP Projects
+  - AI-Powered Applications
+  - ThinkFlow AI — Student Productivity & Study Planning
 
 EXPLORING
   - Advanced Machine Learning
@@ -720,6 +880,11 @@ EXPLORING
   - Artificial Intelligence
   - Computer Vision
   - Advanced Data Science
+  - LLM Integration
+  - Local AI Models
+  - Model Context Protocol (MCP)
+  - AI Orchestration
+  - Open-Source AI Engineering
 
 OPEN TO
   - Data Analyst Internships
@@ -729,6 +894,7 @@ OPEN TO
   - AI / NLP Projects
   - Data Analytics Collaboration
   - Open Source Collaboration
+  - AI Engineering Collaboration
 </pre>
 
 ---
@@ -760,4 +926,5 @@ OPEN TO
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,11,20"/>
 </p>
+
 
