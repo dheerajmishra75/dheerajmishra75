@@ -1,35 +1,29 @@
 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=6,11,20&text=DHEERAJ%20MISHRA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20SQL%20%7C%20PYTHON%20%7C%20POWER%20BI%20%7C%20DATA-DRIVEN%20INSIGHTS&descAlignY=58&descSize=17" width="100%"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=6,11,20&text=DHEERAJ%20MISHRA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20SQL%20%7C%20PYTHON%20%7C%20POWER%20BI%20%7C%20DATA-DRIVEN%20INSIGHTS&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&height=240\&color=gradient\&customColorList=6,11,20\&text=DHEERAJ%20MISHRA\&fontSize=52\&fontColor=ffffff\&fontAlignY=38\&desc=DATA%20ANALYTICS%20%7C%20SQL%20%7C%20PYTHON%20%7C%20POWER%20BI%20%7C%20DATA-DRIVEN%20INSIGHTS\&descAlignY=58\&descSize=17)" width="100%"/>
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=950&lines=Aspiring+Data+Analyst+%7C+Data+Analytics+Focused;Python+%7C+SQL+%7C+Pandas+%7C+Excel+%7C+Power+BI;Exploratory+Data+Analysis+%7C+Data+Visualization;Turning+Raw+Data+into+Meaningful+Business+Insights;Data+Science+%7C+Machine+Learning+%7C+AI+Knowledge" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=950&lines=Aspiring+Data+Analyst+%7C+Data+Analytics+Focused;Python+%7C+SQL+%7C+Pandas+%7C+Excel+%7C+Power+BI;Exploratory+Data+Analysis+%7C+Data+Visualization;Turning+Raw+Data+into+Meaningful+Business+Insights;Data+Science+%7C+Machine+Learning+%7C+AI+Knowledge](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=2600\&pause=900\&color=8B5CF6\&center=true\&vCenter=true\&width=950\&lines=Aspiring+Data+Analyst+%7C+Data+Analytics+Focused;Python+%7C+SQL+%7C+Pandas+%7C+Excel+%7C+Power+BI;Exploratory+Data+Analysis+%7C+Data+Visualization;Turning+Raw+Data+into+Meaningful+Business+Insights;Data+Science+%7C+Machine+Learning+%7C+AI+Knowledge)" />
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DATA%20ANALYST-CAREER%20DIRECTION-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/DATA%20SCIENCE%20%26%20ML-SUPPORTING%20KNOWLEDGE-A855F7?style=for-the-badge"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/DATA%20ANALYST-CAREER%20DIRECTION-8B5CF6?style=for-the-badge](https://img.shields.io/badge/DATA%20ANALYST-CAREER%20DIRECTION-8B5CF6?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/DATA%20SCIENCE%20%26%20ML-SUPPORTING%20KNOWLEDGE-A855F7?style=for-the-badge](https://img.shields.io/badge/DATA%20SCIENCE%20%26%20ML-SUPPORTING%20KNOWLEDGE-A855F7?style=for-the-badge)"/>
+\</p>
 
-<p align="center">
-  <a href="https://github.com/dheerajmishra75">
-    <img src="https://img.shields.io/badge/GitHub-dheerajmishra75-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/dheeraj-mishra-5513b0356">
-    <img src="https://img.shields.io/badge/LinkedIn-Dheeraj%20Mishra-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:dheerajmishra753402@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Portfolio-SOON-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/dheerajmishra75](https://github.com/dheerajmishra75)">\<img src="[https://img.shields.io/badge/GitHub-dheerajmishra75-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-dheerajmishra75-181717?style=for-the-badge\&logo=github)"/>\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/dheeraj-mishra-5513b0356](https://www.linkedin.com/in/dheeraj-mishra-5513b0356)">\<img src="[https://img.shields.io/badge/LinkedIn-Dheeraj%20Mishra-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Dheeraj%20Mishra-0A66C2?style=for-the-badge\&logo=linkedin)"/>\</a>
+&#x20; \<a href="mailto\:dheerajmishra753402\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+&#x20; \<a href="[https://dheeraj-mishra-portfolio-eight.vercel.app/](https://dheeraj-mishra-portfolio-eight.vercel.app/)" target="\_blank">\<img src="[https://img.shields.io/badge/Portfolio-Visit%20My%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>\</a>
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/dheerajmishra75?label=Followers&style=for-the-badge&color=8B5CF6"/>
-  <img src="https://img.shields.io/github/stars/dheerajmishra75?label=Profile%20Stars&style=for-the-badge&color=A855F7"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/github/followers/dheerajmishra75?label=Followers&style=for-the-badge&color=8B5CF6](https://img.shields.io/github/followers/dheerajmishra75?label=Followers\&style=for-the-badge\&color=8B5CF6)"/>
+&#x20; \<img src="[https://img.shields.io/github/stars/dheerajmishra75?label=Profile%20Stars&style=for-the-badge&color=A855F7](https://img.shields.io/github/stars/dheerajmishra75?label=Profile%20Stars\&style=for-the-badge\&color=A855F7)"/>
+\</p>
 
 ---
 
@@ -37,11 +31,11 @@
 
 I am **Dheeraj Mishra**, a B.Tech Computer Science Engineering student primarily focused on building my career as a **Data Analyst**.
 
-My main professional focus is **Data Analytics** — working with data to clean, transform, analyze, visualize, identify patterns, answer business questions, and generate meaningful insights for decision-making.
+My main professional focus is **Data Analytics**: working with data to clean, transform, analyze, visualize, identify patterns, answer business questions, and generate meaningful insights for decision-making.
 
-I work primarily with **Python, SQL, Pandas, NumPy, Excel, Power BI, Matplotlib, and Seaborn** for analytical workflows.
+I work primarily with **Python, SQL, Pandas, NumPy, Excel, Power BI, Matplotlib, and Seaborn**.
 
-Alongside Data Analytics, I also have knowledge of **Data Science, Machine Learning, NLP, Artificial Intelligence, and Computer Vision**. These areas support my analytical background, and I am continuously learning and strengthening my skills in them.
+Alongside Data Analytics, I also have knowledge of **Data Science, Machine Learning, NLP, Artificial Intelligence, and Computer Vision**.
 
 ### Primary Career Focus
 
@@ -71,9 +65,9 @@ Alongside Data Analytics, I also have knowledge of **Data Science, Machine Learn
 - Model Evaluation
 - IoT and Embedded Systems
 
-I have completed a **4-month Data Analysis internship at Elytespark**, where I worked on practical data-analysis problems involving data cleaning, exploration, visualization, interpretation, pattern identification, and dataset analysis.
+I have completed a **4-month Data Analysis internship at Elytespark**, working on data cleaning, exploration, visualization, interpretation, pattern identification, and dataset analysis.
 
-Previously, I worked as a **Data Science Intern at Pinnacle Labs**, where I worked on projects involving Fake News Detection, Sentiment Analysis, and Road Lane Detection.
+Previously, I worked as a **Data Science Intern at Pinnacle Labs**, working on Fake News Detection, Sentiment Analysis, and Road Lane Detection.
 
 ---
 
@@ -82,36 +76,29 @@ Previously, I worked as a **Data Science Intern at Pinnacle Labs**, where I work
 ```text
                     DATA ANALYTICS
                  MAIN CAREER DIRECTION
-                         │
-        ┌─────────────────┼─────────────────┐
-        ▼                 ▼                 ▼
-       SQL              PYTHON          VISUALIZATION
-        │                 │                 │
-   Business Queries     Pandas             Excel
-   Joins                NumPy              Power BI
-   Aggregations         Data Cleaning      Matplotlib
-   Window Functions     EDA                Seaborn
-   Views                Analysis
-        │                 │                 │
-        └─────────────────┼─────────────────┘
-                         ▼
+                         |
+        +----------------+----------------+
+        |                |                |
+        SQL            PYTHON        VISUALIZATION
+        |                |                |
+   Business Queries   Pandas            Excel
+   Joins              NumPy             Power BI
+   Aggregations       Data Cleaning     Matplotlib
+   Window Functions   EDA               Seaborn
+        |                |                |
+        +----------------+----------------+
+                         |
                   BUSINESS INSIGHTS
-                         │
-                         ▼
+                         |
                  DATA-DRIVEN DECISIONS
 
-
               SUPPORTING KNOWLEDGE
-                      │
-        ┌─────────────┼──────────────┐
-        ▼             ▼              ▼
+                      |
+        +-------------+--------------+
+        |             |              |
    DATA SCIENCE   MACHINE LEARNING    AI
-        │             │              │
-        ▼             ▼              ▼
-       NLP       Classification   Computer Vision
-                      │
-                      ▼
-                CONTINUOUS LEARNING
+        |             |              |
+        NLP       Classification  Computer Vision
 ```
 
 ---
@@ -120,145 +107,128 @@ Previously, I worked as a **Data Science Intern at Pinnacle Labs**, where I work
 
 ## Data Analytics — Primary
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQL-336791?style=for-the-badge](https://img.shields.io/badge/SQL-336791?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=matplotlib\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>
+\</p>
 
-## Data Science & Machine Learning — Supporting Skills
+## Data Science & Machine Learning
 
-<p>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Feature%20Engineering-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Model%20Evaluation-6D28D9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Statistical%20Analysis-8B5CF6?style=for-the-badge"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Feature%20Engineering-7C3AED?style=for-the-badge](https://img.shields.io/badge/Feature%20Engineering-7C3AED?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Model%20Evaluation-6D28D9?style=for-the-badge](https://img.shields.io/badge/Model%20Evaluation-6D28D9?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Statistical%20Analysis-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Statistical%20Analysis-8B5CF6?style=for-the-badge)"/>
+\</p>
 
-## NLP & AI — Supporting Knowledge
+## NLP & AI
 
-<p>
-  <img src="https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/TF--IDF-6D28D9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/VADER-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Transformers-FFB000?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge](https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/TF--IDF-6D28D9?style=for-the-badge](https://img.shields.io/badge/TF--IDF-6D28D9?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/VADER-8B5CF6?style=for-the-badge](https://img.shields.io/badge/VADER-8B5CF6?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Transformers-FFB000?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Transformers-FFB000?style=for-the-badge\&logo=huggingface\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)"/>
+\</p>
 
 ## Computer Vision
 
-<p>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-</p>
+\<p>\<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)"/>\</p>
 
 ## Programming Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>
+\</p>
 
 ## Database & Tools
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
+\</p>
 
 ---
 
 # Data Analytics Expertise
 
-| Area | Proficiency | Details |
-|---|---|---|
-| Data Analytics | Advanced | Data cleaning, EDA, analysis, visualization, pattern identification and insight generation |
-| Data Analysis | Advanced | Transforming raw datasets into meaningful analytical findings |
-| SQL | Advanced | Joins, aggregation, subqueries, window functions, views and business analysis |
-| Python | Advanced | Data processing, analysis, visualization and analytical workflows |
-| Pandas | Advanced | Data cleaning, transformation, filtering, grouping and analysis |
-| NumPy | Intermediate | Numerical operations and data manipulation |
-| Excel | Intermediate | Data analysis, organization and reporting |
-| Power BI | Intermediate | Data visualization and analytical reporting |
-| Exploratory Data Analysis | Advanced | Dataset profiling, duplicates, distributions, relationships and outliers |
-| Data Visualization | Intermediate | Matplotlib, Seaborn, Excel and Power BI |
-| Business Analytics | Intermediate | Business questions, KPI-oriented analysis and interpretation |
-| Statistical Analysis | Intermediate | Descriptive statistics, correlation and relationship analysis |
+| Area               | Proficiency  | Details                                                      |
+| ------------------ | ------------ | ------------------------------------------------------------ |
+| Data Analytics     | Advanced     | Data cleaning, EDA, analysis, visualization and insights     |
+| Data Analysis      | Advanced     | Transforming raw datasets into analytical findings           |
+| SQL                | Advanced     | Joins, aggregation, subqueries, window functions and views   |
+| Python             | Advanced     | Data processing, analysis and visualization                  |
+| Pandas             | Advanced     | Data cleaning, transformation, filtering and grouping        |
+| NumPy              | Intermediate | Numerical operations and data manipulation                   |
+| Excel              | Intermediate | Data analysis, organization and reporting                    |
+| Power BI           | Intermediate | Data visualization and reporting                             |
+| EDA                | Advanced     | Dataset profiling, distributions, relationships and outliers |
+| Data Visualization | Intermediate | Matplotlib, Seaborn, Excel and Power BI                      |
+| Business Analytics | Intermediate | Business questions, KPIs and interpretation                  |
+| Statistics         | Intermediate | Descriptive statistics and correlation                       |
 
 ---
 
 # Data Science & Machine Learning Knowledge
 
-| Domain | Proficiency | Details |
-|---|---|---|
-| Data Science | Intermediate | Data preprocessing, feature engineering, analysis and ML workflows |
-| Machine Learning | Intermediate | Supervised learning, classification and model evaluation |
-| NLP | Intermediate | Text preprocessing, TF-IDF, sentiment classification and transformer-based analysis |
-| Sentiment Analysis | Intermediate | VADER and CardiffNLP RoBERTa based sentiment analysis |
-| Computer Vision | Intermediate | OpenCV, edge detection, region masking and lane detection |
-| Feature Engineering | Intermediate | Transforming raw data into useful model features |
-| Model Evaluation | Intermediate | Comparing models and evaluating classification performance |
-| Artificial Intelligence | Learning | Continuously strengthening practical AI and ML knowledge |
+| Domain                  | Proficiency  | Details                                           |
+| ----------------------- | ------------ | ------------------------------------------------- |
+| Data Science            | Intermediate | Data preprocessing and ML workflows               |
+| Machine Learning        | Intermediate | Supervised learning and classification            |
+| NLP                     | Intermediate | Text preprocessing, TF-IDF and sentiment analysis |
+| Sentiment Analysis      | Intermediate | VADER and CardiffNLP RoBERTa                      |
+| Computer Vision         | Intermediate | OpenCV and lane detection                         |
+| Feature Engineering     | Intermediate | Creating useful model features                    |
+| Model Evaluation        | Intermediate | Classification performance evaluation             |
+| Artificial Intelligence | Learning     | Practical AI and ML knowledge                     |
 
 ---
 
 # Featured Projects
 
-<details>
-<summary><strong>01 — Real Estate Data Analysis</strong></summary>
+\<details>
+\<summary>\<strong>01 — Real Estate Data Analysis\</strong>\</summary>
 
-### Overview
-
-A data analysis project focused on understanding property pricing patterns and relationships within a real estate dataset.
+A data analysis project focused on property pricing patterns and relationships.
 
 ### Dataset
 
 - **19,515 records**
 - **12 original columns**
 - **5,292 duplicate records removed**
-- Property-level information covering area, price, property type, locality, BHK, RERA status, builder and listing source.
+- Property area, price, type, locality, BHK, RERA status, builder and listing source.
 
-### Analysis Performed
+### Analysis
 
-- Data cleaning
-- Duplicate removal
+- Data cleaning and duplicate removal
 - Missing-value inspection
 - Descriptive statistics
-- Feature exploration
-- Property-type analysis
-- BHK analysis
-- Locality analysis
-- RERA analysis
+- Property-type and BHK analysis
+- Locality and RERA analysis
 - Builder and listing-source analysis
 - Outlier analysis
-- Area vs price relationship analysis
+- Area vs price analysis
 - Rate-per-square-foot analysis
 - Data visualization
 
 ### Key Finding
 
-The observed correlation between property area and price was approximately:
-
-**0.1974**
-
-This indicates a positive but relatively weak linear relationship within the analyzed dataset.
+Observed correlation between property area and price: **0.1974**.
 
 ### Stack
 
-| Category | Technologies |
-|---|---|
-| Language | Python |
-| Data Processing | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Environment | Jupyter Notebook |
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
 
 ### Links
 
@@ -266,20 +236,14 @@ This indicates a positive but relatively weak linear relationship within the ana
 - [Live Project](https://real-estate-data-analysis.vercel.app/)
 - [Notebook](https://github.com/dheerajmishra75/Real-Estate-Data-Analysis/blob/main/notebook/Real%20Estate%20Data%20Analysis%20Project.ipynb)
 
-</details>
+\</details>
 
----
+\<details>
+\<summary>\<strong>02 — DheerajShop Analytics\</strong>\</summary>
 
-<details>
-<summary><strong>02 — DheerajShop Analytics</strong></summary>
+A SQL-driven e-commerce analytics project focused on relational database design and business analysis.
 
-### Overview
-
-A SQL-driven e-commerce data analytics project focused on database design, business analysis, advanced SQL querying, and database views.
-
-### Database Structure
-
-The project works with five relational tables:
+### Database Tables
 
 - Customers
 - Products
@@ -289,65 +253,50 @@ The project works with five relational tables:
 
 ### SQL Concepts
 
-- INNER JOIN
-- LEFT JOIN
-- GROUP BY
-- Aggregate Functions
-- CASE
-- Subqueries
-- RANK()
-- ROW_NUMBER()
+- INNER JOIN and LEFT JOIN
+- GROUP BY and aggregate functions
+- CASE and subqueries
+- RANK() and ROW_NUMBER()
 - PARTITION BY
-- Database Views
+- Database views
 
-### Business Analysis
-
-The project contains **17 business analyses** designed around e-commerce sales and customer data.
+Contains **17 business analyses** around e-commerce sales and customer data.
 
 ### Stack
 
-| Category | Technologies |
-|---|---|
-| Database | PostgreSQL |
-| Query Language | SQL |
-| Analysis | Business / E-commerce Analytics |
-| Concepts | Joins, Aggregations, Subqueries, Window Functions, Views |
+PostgreSQL, SQL, joins, aggregations, subqueries and window functions.
 
 ### Links
 
 - [Repository](https://github.com/dheerajmishra75/dheerajshopanalytics)
 - [Live Project](https://dheerajshopanalytics.vercel.app/)
 
-</details>
+\</details>
 
----
+\<details>
+\<summary>\<strong>03 — Fake News Detection\</strong>\</summary>
 
-<details>
-<summary><strong>03 — Fake News Detection</strong></summary>
-
-### Overview
-
-A Natural Language Processing and Machine Learning project designed to classify news articles as **Fake** or **True** using textual features and supervised classification algorithms.
+An NLP and Machine Learning project to classify news articles as Fake or True.
 
 ### Workflow
 
 ```text
 News Dataset
-      ↓
+     |
 Text Cleaning
-      ↓
+     |
 Preprocessing
-      ↓
+     |
 TF-IDF Vectorization
-      ↓
+     |
 Model Training
-      ↓
+     |
 Model Evaluation
-      ↓
+     |
 Fake / True Classification
 ```
 
-### Models Used
+### Models
 
 - Logistic Regression
 - Decision Tree
@@ -356,100 +305,50 @@ Fake / True Classification
 
 ### Reported Results
 
-| Model | Accuracy |
-|---|---:|
-| Logistic Regression | 98.57% |
-| Random Forest | 98.90% |
+| Model               | Accuracy |
+| ------------------- | -------: |
+| Logistic Regression |   98.57% |
+| Random Forest       |   98.90% |
 
 ### Stack
 
-| Category | Technologies |
-|---|---|
-| Language | Python |
-| NLP | Text Preprocessing, TF-IDF |
-| ML | Scikit-learn |
-| Models | Logistic Regression, Decision Tree, Random Forest, Gradient Boosting |
-| Dataset | Fake / True News Dataset |
+Python, Pandas, Scikit-learn, NLP, TF-IDF.
 
 ### Links
 
 - [Repository](https://github.com/dheerajmishra75/fake-genuine-news-detection)
 - [Live Project](https://fake-genuine-news-detection.vercel.app/)
 
-</details>
+\</details>
 
----
+\<details>
+\<summary>\<strong>04 — Sentiment Sense\</strong>\</summary>
 
-<details>
-<summary><strong>04 — Sentiment Sense</strong></summary>
+An NLP-based sentiment analysis project that analyzes textual reviews using a rule-based sentiment analyzer and a pretrained transformer model.
 
-### Overview
-
-An NLP-based sentiment analysis project that analyzes textual reviews and determines sentiment using both a rule-based sentiment analyzer and a pretrained transformer model.
-
-### Approach
-
-```text
-Review Text
-    ↓
-Text Processing
-    ↓
-VADER Sentiment Analysis
-    ↓
-CardiffNLP RoBERTa
-    ↓
-Sentiment Classification
-```
-
-### Models / Techniques
+### Techniques
 
 - VADER
 - CardiffNLP RoBERTa
-- NLP text processing
+- Text processing
 - Sentiment classification
 - Amazon Reviews dataset
 
 ### Stack
 
-| Category | Technologies |
-|---|---|
-| Language | Python |
-| NLP | Natural Language Processing |
-| Sentiment | VADER |
-| Transformer | CardiffNLP RoBERTa |
-| Dataset | Amazon Reviews |
+Python, NLP, VADER, CardiffNLP RoBERTa.
 
 ### Links
 
 - [Repository](https://github.com/dheerajmishra75/sentiment-sense)
 - [Live Project](https://sentiment-sense-ten.vercel.app/)
 
-</details>
+\</details>
 
----
+\<details>
+\<summary>\<strong>05 — Road Lane Detection\</strong>\</summary>
 
-<details>
-<summary><strong>05 — Road Lane Detection</strong></summary>
-
-### Overview
-
-A computer vision project focused on detecting road lane markings from visual input using OpenCV-based image processing techniques.
-
-### Approach
-
-```text
-Input Frame
-    ↓
-Image Processing
-    ↓
-Edge Detection
-    ↓
-Region Masking
-    ↓
-Lane Marking Detection
-    ↓
-Real-Time Analysis
-```
+A computer vision project focused on detecting road lane markings using OpenCV-based image processing.
 
 ### Techniques
 
@@ -457,209 +356,137 @@ Real-Time Analysis
 - Edge detection
 - Region masking
 - Lane-marking detection
-- Real-time frame analysis
+- Frame analysis
 
 ### Stack
 
-| Category | Technologies |
-|---|---|
-| Language | Python |
-| Computer Vision | OpenCV |
-| Processing | Edge Detection, Region Masking |
-| Application | Lane Detection |
+Python, OpenCV, Computer Vision.
 
 ### Repository
 
-- [Road Lane Detection Repository](https://github.com/dheerajmishra75/Road-Lane-Detection)
+- [Road Lane Detection](https://github.com/dheerajmishra75/Road-Lane-Detection)
 
-</details>
+\</details>
 
----
+\<details>
+\<summary>\<strong>06 — ThinkFlow AI | AI-Powered Study Planning Workspace\</strong>\</summary>
 
-<details>
-<summary><strong>06 — ThinkFlow AI | AI-Powered Study Planning Workspace</strong></summary>
-
-### Overview
-
-**ThinkFlow AI** is an AI-powered study planner designed to help students manage study schedules, organize academic tasks, track learning progress, and stay focused from one place.
-
-The goal behind ThinkFlow AI is to help students move from scattered study plans to a more structured and effective learning routine.
-
-It brings study planning, task management, productivity, progress tracking, and intelligent assistance together in one workspace.
+**ThinkFlow AI** is an AI-powered study planner designed to help students manage study schedules, academic tasks, learning progress and productivity.
 
 ### Key Features
 
-#### 1. Smart Study Planning
-
-- Organize study tasks.
-- Create structured study schedules.
-- Manage learning routines.
-- Keep academic activities organized in one place.
-
-#### 2. Task Management
-
-- Manage academic tasks and assignments.
-- Track deadlines.
-- Organize daily priorities.
-- Maintain a structured workflow for academic responsibilities.
-
-#### 3. Focus & Productivity
-
-- Build a focused study routine.
-- Stay consistent with academic goals.
-- Organize daily study activities.
-- Improve productivity through structured planning.
-
-#### 4. Progress Tracking
-
-- Monitor learning progress.
-- Track academic activities.
-- Identify areas that need attention.
-- Maintain visibility into learning progress.
-
-#### 5. AI-Powered Experience
-
-- Bring intelligent assistance into the study-planning workflow.
-- Provide AI-powered study assistance.
-- Support students in organizing their learning activities.
+- Smart study planning
+- Study schedules and task management
+- Assignment and deadline tracking
+- Focus and productivity workflows
+- Learning progress tracking
+- AI-powered study assistance
 
 ### Project Philosophy
 
 ```text
-       PLAN
-         ↓
-       FOCUS
-         ↓
-      IMPROVE
+PLAN
+  |
+FOCUS
+  |
+IMPROVE
 ```
 
-ThinkFlow AI follows a simple philosophy:
-
-- **PLAN:** Organize study schedules, tasks, and academic priorities.
-- **FOCUS:** Build consistent study habits and stay productive.
-- **IMPROVE:** Track learning progress and identify areas that need attention.
-
 ### Development Experience
-
-Building ThinkFlow AI has been a valuable hands-on experience in:
 
 - Product development
 - Frontend and backend integration
 - Authentication
 - Database management
 - AI-powered application development
-- Building solutions around real student needs
-- Developing and improving a practical student productivity product
+- Building solutions around student needs
 
-### Project Links
+### Links
 
-- **Live Website:** [ThinkFlow AI](https://thinkflow-study-planner.vercel.app/)
-- **GitHub Repository:** [ThinkFlow AI Repository](https://github.com/dheerajmishra75/thinkflow-study-planner)
+- [Live Website](https://thinkflow-study-planner.vercel.app/)
+- [GitHub Repository](https://github.com/dheerajmishra75/thinkflow-study-planner)
 
-</details>
+\</details>
 
----
+\<details>
+\<summary>\<strong>07 — OpenOrbit | AI-Powered Open Source Contribution Assistant\</strong>\</summary>
 
-<details>
-<summary><strong>07 — OpenOrbit | AI-Powered Open Source Contribution Assistant</strong></summary>
-
-### Overview
-
-**OpenOrbit** is an AI-powered Open Source Contribution Assistant designed to make contributing to open-source projects easier, smarter, and more accessible.
-
-The idea behind OpenOrbit is to help developers discover meaningful GitHub issues, understand unfamiliar repositories, and move towards making quality contributions with AI-powered guidance.
-
-Our team received **Best Open-Source AI Project recognition** at Hacktoberfest Hack Day, Lucknow × Integral University, Lucknow, under Major League Hacking's (MLH) Build Open-Source AI track.
+OpenOrbit helps developers discover GitHub issues, understand repositories and plan open-source contributions with AI-powered guidance.
 
 ### My Contributions
 
-I primarily worked on the **AI and Python engineering layer**, focusing on:
+I primarily worked on the **AI and Python engineering layer**:
 
-- Designing and developing the Python-based AI service using FastAPI.
-- Working with open-weight AI models, particularly Google's Gemma.
-- Integrating and experimenting with Ollama for local model inference.
-- Building AI-powered contribution planning and repository-context workflows.
-- Working on MCP (Model Context Protocol) integration to connect AI workflows with real GitHub repository tools.
-- Exploring context processing and AI orchestration to make generated contribution plans more relevant and grounded in actual repository information.
+- Python-based AI service using FastAPI
+- Open-weight AI models, including Google's Gemma
+- Ollama for local model inference
+- AI-powered contribution planning
+- Repository-context workflows
+- MCP integration with GitHub repository tools
+- Context processing and AI orchestration
 
 ### Technical Focus
 
-| Area | Technologies / Concepts |
-|---|---|
-| Backend AI Service | Python, FastAPI |
-| AI Models | Google Gemma |
-| Local Model Inference | Ollama |
-| AI Integration | LLM Integration |
-| Tool Integration | Model Context Protocol (MCP) |
-| Developer Platform | GitHub |
-| Application | Open Source Contribution Assistant |
-| AI Engineering | Context Processing, AI Orchestration |
+| Area               | Technologies                      |
+| ------------------ | --------------------------------- |
+| Backend AI Service | Python, FastAPI                   |
+| AI Models          | Google Gemma                      |
+| Local Inference    | Ollama                            |
+| Tool Integration   | Model Context Protocol            |
+| Developer Platform | GitHub                            |
+| AI Engineering     | Context Processing, Orchestration |
 
 ### Recognition
 
-- **Best Open-Source AI Project Recognition**
-- Hacktoberfest Hack Day, Lucknow × Integral University, Lucknow.
-- Major League Hacking (MLH) Build Open-Source AI Track.
-- Received a **$25 USD digital gift card** as part of the winning recognition.
+Our team received **Best Open-Source AI Project recognition** at Hacktoberfest Hack Day, Lucknow × Integral University, under MLH's Build Open-Source AI track.
 
-This experience helped me understand how AI models, repository context, external tools, and backend services can work together to solve real developer problems.
-
-It was a team effort, and the recognition belongs to everyone who contributed to making OpenOrbit happen.
+- Best Open-Source AI Project recognition
+- Received a **$25 USD digital gift card** as part of the recognition
 
 ### Project Link
 
 - [Explore OpenOrbit](https://lnkd.in/guwUaEnf)
 
-</details>
+\</details>
 
----
-
-<details>
-<summary><strong>08 — Drishti: SROM | Smart Room Occupancy Monitor</strong></summary>
-
-### Overview
+\<details>
+\<summary>\<strong>08 — Drishti: SROM | Smart Room Occupancy Monitor\</strong>\</summary>
 
 **Drishti: SROM (Smart Room Occupancy Monitor)** is an IoT and embedded-systems project designed to detect and monitor room occupancy in real time.
 
-The project was presented at **KMCLU AI MANTHAN 1.0**, held on **1 October 2026** at Khwaja Moinuddin Chishti Language University, Lucknow, as part of the university's 17th Foundation Day celebrations.
+Presented at **KMCLU AI MANTHAN 1.0**, held on **1 October 2026** at Khwaja Moinuddin Chishti Language University, Lucknow.
 
 ### My Role
 
 **Hardware Lead / Embedded Systems Engineer**
 
-My responsibilities included:
+### Responsibilities
 
-- Working on ESP32 integration.
-- Integrating sensors with the embedded system.
-- Implementing motion-detection logic.
-- Supporting device communication and hardware integration.
-- Contributing to the overall system implementation and real-time occupancy monitoring workflow.
-
-### System Overview
-
-The project combines embedded hardware and IoT connectivity to monitor room occupancy and make monitoring information available through a cloud-connected interface using **Blynk**.
+- ESP32 integration
+- Sensor integration
+- Motion-detection logic
+- Device communication
+- Hardware integration
+- Real-time occupancy monitoring workflow
 
 ### Technology
 
-| Area | Technologies |
-|---|---|
-| Microcontroller | ESP32 |
-| Domain | Internet of Things (IoT) |
+| Area             | Technologies                         |
+| ---------------- | ------------------------------------ |
+| Microcontroller  | ESP32                                |
+| Domain           | IoT                                  |
 | Embedded Systems | Sensor Integration, Motion Detection |
-| Cloud Monitoring | Blynk |
-| Project Category | AI-Based Hardware / Hardware-IoT |
+| Cloud Monitoring | Blynk                                |
+| Category         | AI-Based Hardware / Hardware-IoT     |
 
 ### Recognition
 
 - **3rd Position — KMCLU AI MANTHAN 1.0**
-- Event date: **1 October 2026**
-- Venue: Khwaja Moinuddin Chishti Language University, Lucknow.
-- Category: **AI-Based Hardware / Hardware-IoT**
-- Received Participation and Team Winning Certificates as part of the team.
+- Date: 1 October 2026
+- Category: AI-Based Hardware / Hardware-IoT
+- Participation and Team Winning Certificates
 
-The recognition was a team achievement involving hardware, embedded development, software, dashboard development, testing, presentation, and documentation.
-
-</details>
+\</details>
 
 ---
 
@@ -669,8 +496,6 @@ The recognition was a team achievement involving hardware, embedded development,
 
 **4-Month Internship — Completed**
 
-Worked on practical data-analysis problems involving:
-
 - Data cleaning and preparation
 - Dataset exploration
 - Exploratory Data Analysis
@@ -678,48 +503,36 @@ Worked on practical data-analysis problems involving:
 - Pattern identification
 - Data interpretation
 - Practical problem solving
-- Working with real-world datasets
 
-**Skills:** Python · Pandas · NumPy · Data Analysis · EDA · Visualization · Data Interpretation
-
----
+**Skills:** Python, Pandas, NumPy, Data Analysis, EDA, Visualization.
 
 ## Data Science Intern — Pinnacle Labs
 
 **November 2025 — December 2025**
-
-Worked on practical Data Science projects involving:
 
 - Fake News Detection
 - Sentiment Analysis
 - Road Lane Detection
 - Data preprocessing
 - Feature engineering
-- Machine learning model evaluation
-- NLP workflows
-- Computer vision workflows
+- Model evaluation
+- NLP and Computer Vision workflows
 
-**Skills:** Python · Pandas · NumPy · Scikit-learn · NLP · Computer Vision
-
----
+**Skills:** Python, Pandas, NumPy, Scikit-learn, NLP, Computer Vision.
 
 ## Contributor — GirlScript Summer of Code
 
 **September 2025 — December 2025**
 
-Contributed to open-source development through GirlScript Summer of Code 2025.
+Contributed to open-source development through GSSoC 2025.
 
-**Focus:** Open Source · Collaboration · GitHub · Software Projects
-
----
+**Focus:** Open Source, Collaboration, GitHub.
 
 ## Founder — Joker Esports
 
 **December 2022 — Present**
 
 Founded and managed a BGMI-focused esports community.
-
-Responsibilities include:
 
 - Organizing free-entry scrims
 - Organizing tournaments
@@ -728,25 +541,25 @@ Responsibilities include:
 - Player engagement
 - Managing recurring esports activities
 
-**Skills:** Leadership · Community Management · Event Planning · Coordination
+**Skills:** Leadership, Community Management, Event Planning, Coordination.
 
 ---
 
 # Achievements
 
-| Recognition | Details |
-|---|---|
-| KMCLU AI MANTHAN 1.0 (2026) | **3rd Position** for Drishti: SROM in the AI-Based Hardware / Hardware-IoT category; Hardware Lead / Embedded Systems Engineer |
-| Samsung Innovation Campus | Completed a 2-month program focused on Artificial Intelligence, Big Data and Data Science |
-| Smart India Hackathon 2025 | Participated in the Internal Round |
-| GirlScript Summer of Code 2025 | Open-source contributor |
-| Stan Fest 2024 | Volunteer |
-| Joker Esports | Founder and Manager of BGMI esports community |
-| Sipher Web Academy | Best Project Rank-1 Award — Python With Data Science |
-| Hacktoberfest Hack Day, Lucknow | Team recognition for Best Open-Source AI Project under MLH's Build Open-Source AI track through OpenOrbit |
-| Major League Hacking (MLH) | Received a $25 USD digital gift card as part of the OpenOrbit project recognition |
-| Google Cloud × GeeksforGeeks | Successfully completed the learning program and earned 3 Google Cloud badges |
-| AWS Builder Center | Received AWS Builder Center goodies in recognition of engagement with the technology and learning community |
+| Recognition                     | Details                                                                                 |
+| ------------------------------- | --------------------------------------------------------------------------------------- |
+| KMCLU AI MANTHAN 1.0 (2026)     | **3rd Position** for Drishti: SROM in AI-Based Hardware / Hardware-IoT; Hardware Lead   |
+| Samsung Innovation Campus       | Completed a 2-month program in AI, Big Data and Data Science                            |
+| Smart India Hackathon 2025      | Participated in the Internal Round                                                      |
+| GirlScript Summer of Code 2025  | Open-source contributor                                                                 |
+| Stan Fest 2024                  | Volunteer                                                                               |
+| Joker Esports                   | Founder and Manager of BGMI esports community                                           |
+| Sipher Web Academy              | Best Project Rank-1 Award — Python With Data Science                                    |
+| Hacktoberfest Hack Day, Lucknow | Team recognition for Best Open-Source AI Project under MLH's Build Open-Source AI track |
+| Major League Hacking            | Received a $25 USD digital gift card as part of OpenOrbit recognition                   |
+| Google Cloud × GeeksforGeeks    | Completed learning program and earned 3 Google Cloud badges                             |
+| AWS Builder Center              | Received AWS Builder Center goodies                                                     |
 
 ---
 
@@ -754,61 +567,55 @@ Responsibilities include:
 
 ### Sipher Web Academy, Lucknow
 
-- **5-Day Technical Bootcamp — Python With Data Science**
+- 5-Day Technical Bootcamp — Python With Data Science
 - Date of Issue: September 23, 2026
-- **Python with Data Science – Best Project Rank-1 Certificate**
-- **Best Project Rank-1 Award — Python With Data Science**
+- Python with Data Science — Best Project Rank-1 Certificate
 
 ### AWS
 
-- **Data Engineering on AWS — Foundations**
+- Data Engineering on AWS — Foundations
 - Issued: October 2025
 
 ### HCL GUVI
 
-- **Introduction to Data Engineering and Bigdata**
+- Introduction to Data Engineering and Bigdata
 - Issued: August 2025
-- **ChatGPT for Everyone**
+- ChatGPT for Everyone
 - Issued: July 2025
 
 ### Samsung Innovation Campus
 
-- **Artificial Intelligence / Big Data / Data Science**
+- Artificial Intelligence / Big Data / Data Science
 - Duration: 2 Months
 
 ### Smart India Hackathon
 
-- **Smart India Hackathon**
+- Smart India Hackathon
 - Issued: September 2025
 
 ### Combat Cyber Shield Pvt. Ltd.
 
-- **Certificate of Participation**
+- Certificate of Participation
 - Issued: November 2025
 
 ### GroMo
 
-- **Certified Trust and Financial Advisor (CTFA)**
+- Certified Trust and Financial Advisor (CTFA)
 - Issued: July 2025
 
 ### Elytespark
 
-- **Data Analysis Internship Certificate**
-- Completed: 4-Month Internship
-- Focus: Data Analysis, Data Cleaning, EDA, Visualization and Real-World Data
+- Data Analysis Internship Certificate
+- 4-Month Internship
 
 ### Be10x
 
-- **AI Tools & ChatGPT Workshop**
+- AI Tools & ChatGPT Workshop
 - Issued: February 2026
 
 ### Google Cloud × GeeksforGeeks
 
-- **Google Cloud × GeeksforGeeks Learning Program**
-- Successfully completed the program.
-- Earned **3 Google Cloud skill badges**.
-
-**Badges earned:**
+Successfully completed the learning program and earned 3 Google Cloud skill badges:
 
 - Create Your First Gemini Enterprise Application
 - Configure Service Accounts and IAM Roles for Google Cloud
@@ -818,166 +625,141 @@ Responsibilities include:
 
 # Coding & Professional Profiles
 
-<p align="center">
-
-<a href="https://github.com/dheerajmishra75">
-<img src="https://img.shields.io/badge/GitHub-dheerajmishra75-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/dheeraj-mishra-5513b0356">
-<img src="https://img.shields.io/badge/LinkedIn-Dheeraj%20Mishra-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://leetcode.com/u/dheerajmishra75/">
-<img src="https://img.shields.io/badge/LeetCode-dheerajmishra75-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.hackerrank.com/profile/dheerajmishra751">
-<img src="https://img.shields.io/badge/HackerRank-dheerajmishra751-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-</p>
+\<p align="center">
+\<a href="[https://github.com/dheerajmishra75](https://github.com/dheerajmishra75)">\<img src="[https://img.shields.io/badge/GitHub-dheerajmishra75-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-dheerajmishra75-181717?style=for-the-badge\&logo=github)"/>\</a>
+\<a href="[https://www.linkedin.com/in/dheeraj-mishra-5513b0356](https://www.linkedin.com/in/dheeraj-mishra-5513b0356)">\<img src="[https://img.shields.io/badge/LinkedIn-Dheeraj%20Mishra-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Dheeraj%20Mishra-0A66C2?style=for-the-badge\&logo=linkedin)"/>\</a>
+\<a href="[https://leetcode.com/u/dheerajmishra75/](https://leetcode.com/u/dheerajmishra75/)">\<img src="[https://img.shields.io/badge/LeetCode-dheerajmishra75-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-dheerajmishra75-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>\</a>
+\<a href="[https://www.hackerrank.com/profile/dheerajmishra751](https://www.hackerrank.com/profile/dheerajmishra751)">\<img src="[https://img.shields.io/badge/HackerRank-dheerajmishra751-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-dheerajmishra751-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>\</a>
+\<a href="[https://dheeraj-mishra-portfolio-eight.vercel.app/](https://dheeraj-mishra-portfolio-eight.vercel.app/)" target="\_blank">\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>\</a>
+\</p>
 
 ---
 
 # GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dheerajmishra75&show_icons=true&theme=nord&hide_border=true&include_all_commits=true&title_color=7DD3FC&icon_color=7DD3FC&text_color=7DD3FC" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheerajmishra75&layout=compact&theme=nord&hide_border=true&title_color=7DD3FC&text_color=7DD3FC" height="180"/>
-</p>
+\<p align="center">
+\<img src="[https://github-readme-stats.vercel.app/api?username=dheerajmishra75&show_icons=true&theme=nord&hide_border=true&include_all_commits=true&title_color=7DD3FC&icon_color=7DD3FC&text_color=7DD3FC](https://github-readme-stats.vercel.app/api?username=dheerajmishra75\&show_icons=true\&theme=nord\&hide_border=true\&include_all_commits=true\&title_color=7DD3FC\&icon_color=7DD3FC\&text_color=7DD3FC)" height="180"/>
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dheerajmishra75&layout=compact&theme=nord&hide_border=true&title_color=7DD3FC&text_color=7DD3FC](https://github-readme-stats.vercel.app/api/top-langs/?username=dheerajmishra75\&layout=compact\&theme=nord\&hide_border=true\&title_color=7DD3FC\&text_color=7DD3FC)" height="180"/>
+\</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dheerajmishra75&theme=nord&hide_border=true&ring=7DD3FC&fire=7DD3FC&currStreakLabel=7DD3FC" width="70%"/>
-</p>
+\<p align="center">
+\<img src="[https://streak-stats.demolab.com?user=dheerajmishra75&theme=nord&hide_border=true&ring=7DD3FC&fire=7DD3FC&currStreakLabel=7DD3FC](https://streak-stats.demolab.com?user=dheerajmishra75\&theme=nord\&hide_border=true\&ring=7DD3FC\&fire=7DD3FC\&currStreakLabel=7DD3FC)" width="70%"/>
+\</p>
 
 ---
 
 # GitHub Trophies
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://trophy.ryglcloud.net/?username=dheerajmishra75&theme=onedark&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=6" alt="GitHub Profile Trophies"/>
-  </a>
-</p>
+\<p align="center">
+\<a href="[https://github.com/ryo-ma/github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy)">
+\<img src="[https://trophy.ryglcloud.net/?username=dheerajmishra75&theme=onedark&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=6](https://trophy.ryglcloud.net/?username=dheerajmishra75\&theme=onedark\&no-frame=true\&no-bg=true\&margin-w=10\&margin-h=10\&row=1\&column=6)" alt="GitHub Profile Trophies"/>
+\</a>
+\</p>
 
 ---
 
 # Contribution Activity
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-light.svg"/>
-    <img alt="GitHub Contribution Activity" src="https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-light.svg"/>
-  </picture>
-</p>
+\<p align="center">
+\<picture>
+\<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-dark.svg](https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-dark.svg)"/>
+\<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-light.svg](https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-light.svg)"/>
+\<img alt="GitHub Contribution Activity" src="[https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-light.svg](https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/activity-graph-light.svg)"/>
+\</picture>
+\</p>
 
 ---
 
 # Contribution Snake
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</p>
+\<p align="center">
+\<picture>
+\<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake-dark.svg)"/>
+\<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake.svg)"/>
+\<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/dheerajmishra75/dheerajmishra75/output/github-contribution-grid-snake.svg)"/>
+\</picture>
+\</p>
 
 ---
 
 # Current Focus
 
-<pre>
+\<pre>
 PRIMARY FOCUS
-  - Data Analytics
-  - Data Analyst Career Preparation
-  - SQL
-  - Python for Data Analysis
-  - Pandas
-  - NumPy
-  - Excel
-  - Power BI
-  - Exploratory Data Analysis
-  - Data Visualization
-  - Business Analytics
-  - Statistical Analysis
-  - Business Insights
+&#x20; \- Data Analytics
+&#x20; \- Data Analyst Career Preparation
+&#x20; \- SQL
+&#x20; \- Python for Data Analysis
+&#x20; \- Pandas
+&#x20; \- NumPy
+&#x20; \- Excel
+&#x20; \- Power BI
+&#x20; \- Exploratory Data Analysis
+&#x20; \- Data Visualization
+&#x20; \- Business Analytics
+&#x20; \- Statistical Analysis
+&#x20; \- Business Insights
 
 CURRENTLY LEARNING
-  - Advanced Data Analytics
-  - Advanced SQL
-  - Statistics
-  - Machine Learning
-  - Data Science
-  - NLP
-  - Artificial Intelligence
-  - AI Engineering
-  - Open-Source AI Development
-  - Google Cloud Technologies
+&#x20; \- Advanced Data Analytics
+&#x20; \- Advanced SQL
+&#x20; \- Statistics
+&#x20; \- Machine Learning
+&#x20; \- Data Science
+&#x20; \- NLP
+&#x20; \- Artificial Intelligence
+&#x20; \- AI Engineering
+&#x20; \- Open-Source AI Development
+&#x20; \- Google Cloud Technologies
 
 BUILDING
-  - Data Analysis Projects
-  - SQL Analytics Projects
-  - Business Analytics Projects
-  - Machine Learning Projects
-  - NLP Projects
-  - AI-Powered Applications
-  - ThinkFlow AI — Student Productivity & Study Planning
+&#x20; \- Data Analysis Projects
+&#x20; \- SQL Analytics Projects
+&#x20; \- Business Analytics Projects
+&#x20; \- Machine Learning Projects
+&#x20; \- NLP Projects
+&#x20; \- AI-Powered Applications
+&#x20; \- ThinkFlow AI — Student Productivity & Study Planning
 
 EXPLORING
-  - Advanced Machine Learning
-  - Transformer Models
-  - Artificial Intelligence
-  - Computer Vision
-  - Advanced Data Science
-  - LLM Integration
-  - Local AI Models
-  - Model Context Protocol (MCP)
-  - AI Orchestration
-  - Open-Source AI Engineering
+&#x20; \- Advanced Machine Learning
+&#x20; \- Transformer Models
+&#x20; \- Artificial Intelligence
+&#x20; \- Computer Vision
+&#x20; \- Advanced Data Science
+&#x20; \- LLM Integration
+&#x20; \- Local AI Models
+&#x20; \- Model Context Protocol (MCP)
+&#x20; \- AI Orchestration
+&#x20; \- Open-Source AI Engineering
 
 OPEN TO
-  - Data Analyst Internships
-  - Data Analytics Opportunities
-  - Data Science Internships
-  - Machine Learning Projects
-  - AI / NLP Projects
-  - Data Analytics Collaboration
-  - Open Source Collaboration
-  - AI Engineering Collaboration
-</pre>
+&#x20; \- Data Analyst Internships
+&#x20; \- Data Analytics Opportunities
+&#x20; \- Data Science Internships
+&#x20; \- Machine Learning Projects
+&#x20; \- AI / NLP Projects
+&#x20; \- Data Analytics Collaboration
+&#x20; \- Open Source Collaboration
+&#x20; \- AI Engineering Collaboration
+\</pre>
 
 ---
 
 # Connect With Me
 
-<p align="center">
-
-<a href="mailto:dheerajmishra753402@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/dheeraj-mishra-5513b0356">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/dheerajmishra75">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
+\<p align="center"> \<a href="mailto\:dheerajmishra753402\@gmail.com">\<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a> \<a href="[https://www.linkedin.com/in/dheeraj-mishra-5513b0356](https://www.linkedin.com/in/dheeraj-mishra-5513b0356)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>\</a> \<a href="[https://github.com/dheerajmishra75](https://github.com/dheerajmishra75)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>\</a> \<a href="[https://dheeraj-mishra-portfolio-eight.vercel.app/](https://dheeraj-mishra-portfolio-eight.vercel.app/)" target="\_blank">\<img src="[https://img.shields.io/badge/Portfolio-Visit%20My%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>\</a> \</p>
 
 ---
 
-<p align="center">
-  <strong>“Turning raw data into meaningful insights and business decisions — while continuously growing in Data Science, Machine Learning and AI.”</strong>
-</p>
+\<p align="center">
+\<strong>“Turning raw data into meaningful insights and business decisions — while continuously growing in Data Science, Machine Learning and AI.”\</strong>
+\</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,11,20"/>
-</p>
+\<p align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,11,20](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=gradient\&customColorList=6,11,20)"/>
+\</p>
+
 
 
 
