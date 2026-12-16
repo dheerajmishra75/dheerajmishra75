@@ -22,7 +22,9 @@
   <a href="mailto:dheerajmishra753402@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <img src="https://img.shields.io/badge/Portfolio-SOON-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <a href="https://dheeraj-mishra-portfolio-eight.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
 </p>
 
 <p align="center">
@@ -608,6 +610,46 @@ It was a team effort, and the recognition belongs to everyone who contributed to
 
 ---
 
+<details>
+<summary><strong>08 — Drishti: SROM | Smart Room Occupancy Monitor</strong></summary>
+
+### Overview
+
+**Drishti: SROM (Smart Room Occupancy Monitor)** is an AI-based hardware / Hardware-IoT project developed for KMCLU AI MANTHAN 1.0. The project uses IoT and embedded technologies to detect motion and monitor room occupancy in real time, with cloud-based monitoring through Blynk.
+
+### My Contributions
+
+As the **Hardware Lead / Embedded Systems Engineer**, I worked on the hardware and embedded systems side of the project, contributing to:
+
+- Sensor and ESP32 integration.
+- Motion detection logic.
+- Device communication.
+- Embedded system implementation.
+- Supporting real-time room occupancy monitoring.
+
+### Technical Focus
+
+| Area | Technologies / Concepts |
+|---|---|
+| Hardware Controller | ESP32 |
+| Project Domain | AI-Based Hardware / Hardware-IoT |
+| Core Functionality | Motion Detection and Room Occupancy Monitoring |
+| IoT Monitoring | Blynk |
+| Engineering Focus | Sensor Integration, Device Communication, Embedded Systems |
+
+### Recognition
+
+- **3rd Position — KMCLU AI MANTHAN 1.0**
+- Presented on **1 October 2026** at Khwaja Moinuddin Chishti Language University, Lucknow.
+- Project: **Drishti: SROM — Smart Room Occupancy Monitor**.
+- Category: **AI-Based Hardware / Hardware-IoT**.
+
+This was a team achievement involving hardware and embedded development, application/dashboard development, testing, presentation, and documentation.
+
+</details>
+
+---
+
 # Experience
 
 ## Data Analysis Intern — Elytespark
@@ -690,6 +732,7 @@ Responsibilities include:
 | Joker Esports | Founder and Manager of BGMI esports community |
 | Sipher Web Academy | Best Project Rank-1 Award — Python With Data Science |
 | Hacktoberfest Hack Day, Lucknow | Team recognition for Best Open-Source AI Project under MLH's Build Open-Source AI track through OpenOrbit |
+| KMCLU AI MANTHAN 1.0 | Secured 3rd Position for Drishti: SROM — Smart Room Occupancy Monitor, in the AI-Based Hardware / Hardware-IoT category |
 | Major League Hacking (MLH) | Received a $25 USD digital gift card as part of the OpenOrbit project recognition |
 | Google Cloud × GeeksforGeeks | Successfully completed the learning program and earned 3 Google Cloud badges |
 | AWS Builder Center | Received AWS Builder Center goodies in recognition of engagement with the technology and learning community |
@@ -770,6 +813,10 @@ Responsibilities include:
 
 <a href="https://github.com/dheerajmishra75">
 <img src="https://img.shields.io/badge/GitHub-dheerajmishra75-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://dheeraj-mishra-portfolio-eight.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/dheeraj-mishra-5513b0356">
@@ -926,6 +973,7 @@ OPEN TO
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,11,20"/>
 </p>
+
 
 
 
